@@ -69,7 +69,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemController
   itemPrefab: {fileID: 0}
-  alignmentValue: 10
+  alignmentValue: 1
   itemPosition: {x: 0, y: 0, z: 0}
   itemRotation: {x: 0, y: 0, z: 0}
   itemScale: {x: 1, y: 1, z: 1}
